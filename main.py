@@ -4,4 +4,4 @@ app = FastAPI()
 
 @app.get("/")
 def home():
-    return {"message": "Hello, my invoice assistant is alive!"}
+    return {"message": "Hello, i did it!!"}
